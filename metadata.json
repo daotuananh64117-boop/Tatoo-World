@@ -1,0 +1,5 @@
+{
+  "name": "Studio Lồng tiếng AI",
+  "description": "Một ứng dụng để tạo giọng lồng tiếng từ kịch bản bằng AI. Người dùng có thể quản lý nhiều dòng kịch bản, chọn các giọng đọc khác nhau, thêm hướng dẫn phong cách và tải xuống âm thanh được tạo ra.",
+  "requestFramePermissions": []
+}
